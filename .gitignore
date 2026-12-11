@@ -1,0 +1,28 @@
+# C++ compiled files
+build/
+cmake-build-*/
+
+# Node.js dependencies
+node_modules/
+dashboard/node_modules/
+dashboard/dist/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Environment and secrets
+.env
+.env.*
+!.env.example
+
+# Temporary files
+*.log
+*.pid
+runtime/
+tmp/
+
+# Editor configuration
+.vscode/
+.idea/
+

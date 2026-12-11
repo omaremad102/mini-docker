@@ -1,0 +1,10 @@
+{
+  "timed-task": {
+    "label": "Timed Python task",
+    "file": "timed_task.py",
+    "arguments": [
+      { "label": "Mode", "choices": ["sleep", "cpu"] },
+      { "label": "Seconds", "min": 0, "max": 300 }
+    ]
+  }
+}
